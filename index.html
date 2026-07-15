@@ -1,0 +1,1686 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>83 Esboços Bíblicos para Jovens que Lutam contra a Ansiedade — Biblioteca de Pregações</title>
+  <meta name="description" content="83 esboços completos de pregação para líderes cristãos ministrarem sobre ansiedade, medo do futuro, comparação e pressão — com texto bíblico, três pontos, aplicação prática e perguntas de reflexão." />
+
+  <!-- Pixel de rastreamento — Utmify -->
+  <script>
+    window.pixelId = "6a56e078aedbcec0b0fc1d7a";
+    var a = document.createElement("script");
+    a.setAttribute("async", "");
+    a.setAttribute("defer", "");
+    a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
+    document.head.appendChild(a);
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* ============================================================
+       TOKENS — Paleta: Azul-noite + Dourado + Verde-sálvia sobre Marfim
+       Azul profundo = calma e confiança (o oposto da ansiedade).
+       Dourado = autoridade bíblica. Sálvia = descanso.
+    ============================================================ */
+    /* ------------------------------------------------------------
+       REGRA DE COR DA PÁGINA
+       1. Não existe cor pastel. Toda cor é cheia e saturada, ou é branco.
+       2. Fundo de seção só tem 2 estados: BRANCO puro ou DESTAQUE
+          (azul #223d6a em degradê). Eles se alternam — nunca dois
+          destaques colados, nunca bege/verde lavado entre eles.
+       3. O dourado foi removido. Acento = azul, verde-vivo e carmim.
+    ------------------------------------------------------------ */
+    :root{
+      /* Primária — Azul-noite. É a espinha da página. */
+      --primary:        hsl(217, 52%, 30%);
+      --primary-dark:   hsl(219, 58%, 21%);
+      --primary-light:  hsl(215, 44%, 43%);
+      --primary-soft:   hsl(217, 40%, 96%);
+
+      /* Fundo de DESTAQUE — as 3 cores do antigo CTA "Sua próxima mensagem
+         começa aqui": base escura em degradê + um halo azul-médio por cima.
+         Só o ÂNGULO e a POSIÇÃO do halo mudam de seção para seção. */
+      --hi:             hsl(219, 56%, 19%);   /* topo da base   #152a4b */
+      --hi-deep:        hsl(219, 62%, 13%);   /* fundo da base  #0d1a35 */
+      --hi-lift:        hsl(216, 48%, 38%);   /* halo de luz    #32588f */
+
+      /* ACENTO — escala derivada do verde de conversão #11c44c (matiz 140).
+         O verde-menta antigo (#45dca3, matiz 157) saiu: era claro e frio
+         demais, e brigava com o verde do botão de compra. Agora o acento
+         da página e o CTA falam a mesma língua.
+         Usar em: badges, eyebrows, filetes, ícones, citações de versículo. */
+      --gold:           hsl(140, 84%, 42%);   /* #11c44c — o verde base   */
+      --gold-dark:      hsl(142, 88%, 30%);   /* #09902f — hover, texto   */
+      --gold-light:     hsl(140, 72%, 62%);   /* #57e082 — só sobre AZUL  */
+      --gold-soft:      hsl(140, 62%, 95%);   /* fundo de chip            */
+
+      /* Verde escuro — texto e badges sobre BRANCO (precisa de contraste) */
+      --olive:          hsl(144, 80%, 22%);   /* #0a6528 */
+      --olive-light:    hsl(142, 72%, 30%);   /* #158339 */
+      --olive-soft:     hsl(140, 55%, 95%);
+
+      /* Carmim — DOR e URGÊNCIA. Nunca em texto corrido:
+         lado "antes" do comparativo, preços riscados, escassez, selos. */
+      --crimson:        hsl(352, 78%, 47%);
+      --crimson-dark:   hsl(352, 80%, 37%);
+      --crimson-light:  hsl(352, 84%, 64%);
+      --crimson-soft:   hsl(352, 80%, 97%);
+
+      /* Neutros FRIOS — o bege saiu. Cinza só para bordas e texto. */
+      --bg-marfim:      #ffffff;
+      --bg-marfim-deep: #ffffff;
+      --text-dark:      hsl(219, 34%, 13%);
+      --text-body:      hsl(219, 14%, 28%);
+      --text-muted:     hsl(219, 10%, 45%);
+      --white:          #ffffff;
+      --border:         hsl(217, 18%, 88%);
+
+      /* Verde de conversão (botões de compra) — mesma família do acento */
+      --buy:            #11c44c;
+      --buy-dark:       hsl(142, 88%, 30%);
+
+      --container: 980px;
+      --container-narrow: 760px;
+      --radius-sm: 10px;
+      --radius-md: 18px;
+      --radius-lg: 26px;
+      --radius-pill: 999px;
+
+      --shadow-subtle: 0 4px 18px hsla(219,40%,20%,.08);
+      --shadow-medium: 0 14px 40px hsla(219,40%,18%,.14);
+      --shadow-large:  0 30px 70px hsla(219,45%,15%,.22);
+      --shadow-gold:   0 12px 34px hsla(160,70%,25%,.26);
+
+      --transition: .4s cubic-bezier(.2,.7,.3,1);
+
+      /* TIPOGRAFIA — Inter é a fonte da página: headlines, subheadlines e corpo.
+         A serifada (--font-serif) é exceção deliberada e só entra em 3 lugares:
+         a frase-mecanismo do hero, os títulos dos bônus e o versículo do rodapé.
+         Não adicione novos usos dela sem uma razão editorial. */
+      --font-body: 'Inter', system-ui, sans-serif;
+      --font-serif: 'Cormorant Garamond', serif;
+      --font-num: 'Outfit', sans-serif;   /* números, botões, tags, eyebrows */
+    }
+
+    /* Fundo das seções de DESTAQUE — mesma receita do antigo CTA final:
+       halo azul-médio por cima de uma base escura em degradê.
+       As cores são sempre as mesmas; cada seção só reposiciona o halo
+       (--hx/--hy) e gira a base (--ha). Assim os blocos escuros são
+       parentes entre si sem serem cópias idênticas. */
+    /* As ÚNICAS 4 seções de destaque da página: hero, bônus, oferta e CTA final.
+       Todo o resto é branco. */
+    .hero,.bonus,.offer,.final{
+      --hx: 50%;  --hy: -6%;   /* centro do halo */
+      --hw: 900px; --hh: 460px; /* raio do halo   */
+      --ha: 160deg;             /* ângulo da base */
+      background:
+        radial-gradient(var(--hw) var(--hh) at var(--hx) var(--hy), var(--hi-lift), transparent 62%),
+        linear-gradient(var(--ha), var(--hi), var(--hi-deep));
+      color:#fff;
+    }
+    /* HERO — luz alta à direita, degradê quase vertical. */
+    .hero{  --hx:74%; --hy:-12%; --hw:1050px; --hh:560px; --ha:172deg; }
+    /* BÔNUS — luz no topo direito, degradê inclinado: os cards flutuam nela. */
+    .bonus{ --hx:82%; --hy:-4%;  --hw:880px;  --hh:520px; --ha:132deg; }
+    /* OFERTA — luz atrás do plano VIP (lado direito da grade). */
+    .offer{ --hx:68%; --hy:-2%;  --hw:960px;  --hh:600px; --ha:196deg; }
+    /* CTA FINAL — o original: halo centralizado, como um holofote no título. */
+    .final{ --hx:50%; --hy:-6%;  --hw:900px;  --hh:460px; --ha:160deg; }
+    /* Cabeçalho de seção quando o fundo é escuro */
+    .bonus .section-head h2,
+    .offer .section-head h2,.final .section-head h2{ color:#fff; }
+    .bonus .section-head .eyebrow,
+    .offer .section-head .eyebrow{ color:var(--gold-light); }
+    .bonus .section-head .rule,
+    .offer .section-head .rule{ background:linear-gradient(90deg,var(--gold-light),var(--gold)); }
+
+    *{ margin:0; padding:0; box-sizing:border-box; }
+    html{ scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+    body{
+      font-family: var(--font-body);
+      color: var(--text-body);
+      background: var(--bg-marfim);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+    img{ max-width:100%; display:block; }
+    a{ color:inherit; text-decoration:none; }
+
+    .container{ width:100%; max-width:var(--container); margin:0 auto; padding:0 22px; }
+    .narrow{ max-width:var(--container-narrow); }
+    section{ padding: 84px 0; position:relative; }
+
+    /* ---- Cabeçalho de seção ---- */
+    .section-head{ text-align:center; max-width:640px; margin:0 auto 52px; }
+    .section-head .eyebrow{
+      display:inline-block; font-family:var(--font-num); font-weight:700;
+      letter-spacing:.16em; text-transform:uppercase; font-size:.72rem;
+      color:var(--gold-dark); margin-bottom:14px;
+    }
+    .section-head h2{
+      font-family:var(--font-body); font-weight:700;
+      font-size: clamp(1.7rem, 4.6vw, 2.7rem); line-height:1.2;
+      color:var(--text-dark); letter-spacing:-.022em;
+    }
+    /* HEADLINES SÃO DE UMA COR SÓ. O .hl marca a palavra-chave da frase,
+       mas herda a cor do título — a ênfase vem do eyebrow, do filete e do
+       resto da seção, não de pintar meia frase de outro tom. */
+    .section-head h2 .hl{ color:inherit; font-style:normal; font-weight:700; }
+    .section-head .rule{
+      width:74px; height:3px; margin:20px auto 0;
+      background:linear-gradient(90deg,var(--gold-light),var(--gold-dark));
+      border-radius:99px;
+    }
+    .section-head p{ margin-top:18px; color:var(--text-muted); font-size:1.06rem; }
+
+    /* Rodízio de acento por seção: o EYEBROW e o FILETE mudam de cor conforme
+       o assunto (verde = descanso, carmim = dor/urgência). O título nunca muda:
+       é sempre de uma cor só. */
+    .vitrine .section-head .eyebrow,
+    .testi .section-head .eyebrow{ color:var(--olive); }
+    .vitrine .section-head .rule,
+    .testi .section-head .rule{ background:linear-gradient(90deg,var(--olive-light),var(--olive)); }
+
+    .compare .section-head .eyebrow{ color:var(--crimson); }
+    .compare .section-head .rule{ background:linear-gradient(90deg,var(--crimson-light),var(--crimson-dark)); }
+
+    /* ============================================================
+       BOTÕES
+    ============================================================ */
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center; gap:.55em;
+      font-family:var(--font-num); font-weight:700; font-size:1.06rem;
+      color:#fff; background:linear-gradient(135deg,var(--primary-light),var(--primary-dark));
+      padding:18px 34px; border-radius:var(--radius-pill); border:none; cursor:pointer;
+      box-shadow:var(--shadow-medium); transition:var(--transition);
+      text-align:center; line-height:1.2;
+    }
+    .btn:hover{ transform:translateY(-3px); box-shadow:var(--shadow-large); }
+    .btn .arrow{ transition:transform .3s; }
+    .btn:hover .arrow{ transform:translateX(4px); }
+
+    /* Sobre as seções de DESTAQUE o botão azul sumiria no fundo:
+       nelas o CTA assume o verde de conversão. */
+    .hero .btn:not(.btn-ghost),
+    .final .btn:not(.btn-ghost){
+      background:linear-gradient(135deg,var(--buy),var(--buy-dark));
+      color:#fff; box-shadow:0 14px 34px hsla(140,88%,28%,.36);
+    }
+
+    .btn-gold{
+      background:linear-gradient(135deg,var(--gold),var(--gold-dark));
+      color:#fff; box-shadow:var(--shadow-gold);
+    }
+    .btn-buy{
+      background:linear-gradient(135deg,var(--buy),var(--buy-dark));
+      color:#fff; box-shadow:0 14px 34px hsla(140,88%,28%,.36);
+      animation:pulse 2.4s infinite;
+    }
+    .btn-ghost{
+      background:transparent; color:var(--primary);
+      border:2px solid var(--border); box-shadow:none; font-weight:600;
+    }
+    .btn-ghost:hover{ border-color:var(--primary); background:var(--primary-soft); transform:none; }
+    .btn-lg{ padding:21px 42px; font-size:1.14rem; }
+    .btn-block{ width:100%; }
+
+    @keyframes pulse{
+      0%{ box-shadow:0 14px 34px hsla(140,88%,28%,.36), 0 0 0 0 hsla(140,84%,42%,.45); }
+      70%{ box-shadow:0 14px 34px hsla(140,88%,28%,.36), 0 0 0 16px hsla(140,84%,42%,0); }
+      100%{ box-shadow:0 14px 34px hsla(140,88%,28%,.36), 0 0 0 0 hsla(140,84%,42%,0); }
+    }
+
+    /* ============================================================
+       0. TOPBAR (marquee)
+    ============================================================ */
+    .topbar{
+      background:#fff; color:var(--primary);
+      border-bottom:1px solid var(--border);
+      overflow:hidden; padding:11px 0; position:relative;
+    }
+    /* as pontas dissolvem no branco, para o marquee não ser "cortado" */
+    .topbar::before,.topbar::after{
+      content:""; position:absolute; top:0; bottom:0; width:8%; z-index:2; pointer-events:none;
+    }
+    .topbar::before{ left:0; background:linear-gradient(90deg,#fff,transparent); }
+    .topbar::after{ right:0; background:linear-gradient(270deg,#fff,transparent); }
+    .topbar-track{
+      display:flex; width:max-content;
+      animation:topbar-scroll 32s linear infinite;
+    }
+    .topbar:hover .topbar-track{ animation-play-state:paused; }
+    .topbar-seq{
+      display:flex; align-items:center; flex:none;
+      font-family:var(--font-num); font-weight:700; font-size:.82rem; letter-spacing:.04em;
+    }
+    .tb-item{ padding:0 22px; white-space:nowrap; }
+    .tb-star{ color:var(--gold); opacity:.65; font-size:.72rem; }
+    @keyframes topbar-scroll{
+      from{ transform:translateX(0); }
+      to{ transform:translateX(-50%); }
+    }
+    @media (prefers-reduced-motion: reduce){
+      .topbar-track{ animation:none; }
+    }
+
+    /* ============================================================
+       1. HERO
+    ============================================================ */
+    /* Fundo herdado da regra de DESTAQUE (ver topo). */
+    .hero{ padding: 70px 0 90px; overflow:hidden; }
+    .hero-stack{
+      display:flex; flex-direction:column; align-items:center; text-align:center;
+      max-width:720px; margin:0 auto;
+    }
+    .hero h1{
+      font-family:var(--font-body); font-weight:800;
+      font-size: clamp(2.1rem, 5.6vw, 3.5rem); line-height:1.14;
+      color:#fff; letter-spacing:-.03em;
+    }
+    .hero h1 .hl{ color:#fff; position:relative; white-space:nowrap; }
+    /* faixa VERDE atrás do número-diferencial, com brilho que varre */
+    .hero h1 .hl-gold{
+      position:relative; isolation:isolate;
+      color:#fff;
+      background:linear-gradient(120deg,var(--gold),var(--gold-dark));
+      padding:.06em .3em; margin:0 -.06em;
+      border-radius:.22em;
+      box-shadow:0 10px 28px hsla(160,80%,20%,.45);
+      -webkit-box-decoration-break:clone; box-decoration-break:clone;
+      overflow:hidden;
+    }
+    .hero h1 .hl-gold::after{
+      content:""; position:absolute; top:0; bottom:0; left:-60%; width:40%; z-index:-1;
+      background:linear-gradient(100deg, transparent, hsla(150,100%,92%,.55), transparent);
+      transform:skewX(-18deg);
+      animation:hl-shine 4.5s ease-in-out infinite;
+    }
+    @keyframes hl-shine{ 0%,55%{ left:-60%; } 100%{ left:130%; } }
+    @media (prefers-reduced-motion: reduce){
+      .hero h1 .hl-gold::after{ animation:none; }
+    }
+    .hero p.sub{
+      margin-top:22px; font-size:1.16rem; color:hsla(212,40%,88%,.92); max-width:560px;
+    }
+    .hero p.sub strong{ color:#fff; }
+    .hero .mechanism{
+      display:inline-flex; align-items:center; gap:10px; margin-top:34px;
+      font-family:var(--font-serif); font-style:italic; font-size:1.24rem;
+      color:var(--gold-light); font-weight:600; justify-content:center; flex-wrap:wrap;
+    }
+    .hero .mechanism b{ color:#fff; font-style:normal; }
+    .hero-cta{ margin-top:26px; }
+    .hero-note{
+      margin-top:16px; font-size:.9rem; color:hsla(212,30%,82%,.75);
+      display:flex; align-items:center; gap:8px; justify-content:center;
+    }
+    .hero-note svg{ flex:none; }
+
+    /* Mockup do produto */
+    /* O mockup é a prova visual do hero: estoura a coluna de texto (720px)
+       e ocupa quase toda a largura útil da tela, com teto generoso. */
+    .book-stage{
+      position:relative; display:flex; justify-content:center; align-items:center;
+      margin-top:44px; margin-inline:calc(50% - 50vw);
+      width:100vw; max-width:100vw;
+    }
+    .book-glow{
+      position:absolute; width:70%; height:76%;
+      background:radial-gradient(circle,var(--gold),transparent 65%);
+      filter:blur(46px); opacity:.34; z-index:0;
+    }
+    .hero-mockup{
+      position:relative; z-index:1; width:min(94vw, 940px); max-width:none; height:auto;
+      filter:drop-shadow(0 32px 60px hsla(219,55%,10%,.38));
+    }
+
+    /* ============================================================
+       2. VITRINE DE DESEJO
+    ============================================================ */
+    /* Fundo sálvia: quebra a alternância branco/marfim e faz os cards
+       (que são brancos) avançarem em vez de sumirem no fundo. */
+    .vitrine{ background:var(--white); }
+    .grid-desire{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+    .desire-card{
+      background:#fff; border:1px solid var(--border);
+      border-radius:var(--radius-md); padding:30px 26px; transition:var(--transition);
+      position:relative; overflow:hidden;
+    }
+    .desire-card:hover{ transform:translateY(-6px); box-shadow:var(--shadow-medium); }
+    .desire-card .card-img{
+      display:block; width:calc(100% + 52px); max-width:none; margin:-30px -26px 22px;
+      aspect-ratio:1 / 1.414; object-fit:cover; object-position:center top;
+      border-bottom:1px solid var(--border);
+      -webkit-mask-image:linear-gradient(180deg,#000 78%,transparent);
+      mask-image:linear-gradient(180deg,#000 78%,transparent);
+    }
+    .desire-card--wide{ grid-column:span 2; display:flex; gap:26px; align-items:center; }
+    .desire-card--wide .card-img{
+      width:200px; flex:0 0 200px; margin:-30px 0 -30px -26px;
+      align-self:stretch; aspect-ratio:auto; height:auto;
+      object-position:center center;
+      -webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);
+      mask-image:linear-gradient(90deg,#000 82%,transparent);
+      border-bottom:none; border-right:1px solid var(--border);
+    }
+    .desire-card--wide > div{ flex:1; }
+    .desire-card .verse{
+      display:inline-block; font-family:var(--font-num); font-weight:800; font-size:.72rem;
+      color:#fff; background:var(--gold-dark); border:1px solid var(--gold-dark);
+      padding:4px 10px; border-radius:var(--radius-pill);
+      letter-spacing:.08em; text-transform:uppercase; margin-bottom:12px;
+    }
+    /* O card da capa é o único que fala do produto inteiro: chip azul */
+    .desire-card--wide .verse{
+      color:#fff; background:var(--primary); border-color:var(--primary);
+    }
+    .desire-card h3{
+      font-family:var(--font-body); font-weight:700; font-size:1.2rem;
+      color:var(--primary); margin-bottom:10px; line-height:1.3; letter-spacing:-.015em;
+    }
+    .desire-card p{ font-size:1rem; color:var(--text-body); line-height:1.6; }
+    .desire-card .quote{
+      display:block; margin-top:14px; font-size:.9rem; font-style:italic;
+      color:var(--olive-light); border-left:2px solid var(--gold); padding-left:12px;
+    }
+
+    /* Faixa de diferencial (scroll-driven) */
+    .desire-strip{
+      --scroll: 0;
+      margin-top:48px; max-width:720px; margin-inline:auto;
+      text-align:center; position:relative; isolation:isolate;
+      border-radius:var(--radius-lg); padding:40px 48px;
+      background:
+        radial-gradient(760px 240px at 50% -40%, hsla(160,70%,40%,.3), transparent 72%),
+        linear-gradient(150deg, var(--primary-light), var(--primary-dark) 78%);
+      box-shadow:var(--shadow-large), inset 0 1px 0 hsla(160,60%,80%,.16);
+      overflow:hidden;
+    }
+    .desire-strip::before{
+      content:""; position:absolute; inset:0; z-index:-1;
+      border-radius:inherit; padding:14px;
+      background:
+        radial-gradient(circle, hsla(157,72%,70%,.85) 1.6px, transparent 2px) 0 0 / 13px 13px;
+      -webkit-mask:
+        linear-gradient(#000 0 0) padding-box,
+        linear-gradient(#000 0 0);
+      -webkit-mask-composite:xor; mask-composite:exclude;
+      -webkit-mask-clip:padding-box, border-box;
+      opacity:.55;
+      background-position: calc(var(--scroll) * 13px) center;
+    }
+    .desire-strip::after{
+      content:""; position:absolute; inset:0; z-index:-1; border-radius:inherit;
+      background:radial-gradient(
+        420px 300px at calc(var(--scroll) * 130% - 15%) 40%,
+        hsla(157,80%,70%,.2), transparent 62%
+      );
+      pointer-events:none; transition:background .1s linear;
+    }
+    .desire-strip .ds-icon{
+      display:block; font-size:1.5rem; color:var(--gold-light);
+      opacity:.85; margin-bottom:10px; letter-spacing:.3em;
+    }
+    .desire-strip .ds-text{
+      font-family:var(--font-body); font-weight:500; font-size:1.16rem; line-height:1.6;
+      color:#eaf2f8; margin:0;
+    }
+    .desire-strip strong{ color:var(--gold-light); }
+    .desire-strip .ds-underline{ position:relative; color:#fff; white-space:nowrap; }
+    .desire-strip .ds-underline::after{
+      content:""; position:absolute; left:0; right:0; bottom:-4px; height:3px;
+      border-radius:99px; transform-origin:left center;
+      transform: scaleX(var(--scroll));
+      background:linear-gradient(90deg, var(--gold-light), var(--gold));
+      box-shadow:0 0 12px hsla(157,72%,58%,.6);
+    }
+    @media (prefers-reduced-motion: reduce){
+      .desire-strip::before,.desire-strip::after{ background-position:center; }
+      .desire-strip .ds-underline::after{ transform:scaleX(1); }
+    }
+
+    /* ============================================================
+       3. COMPARATIVO
+    ============================================================ */
+    .compare{ background:var(--white); }
+
+    /* Grade ÚNICA e compartilhada: cada dor e sua solução ocupam a MESMA linha.
+       É o alinhamento par a par que faz o comparativo ser lido em duplas. */
+    .compare-duel{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      column-gap:22px;
+      position:relative;
+    }
+    /* Cada célula pinta o próprio fundo (em vez de um elemento vazio esticado
+       por trás do grid, que o auto-placement quebrava). O arredondamento fica
+       só nas pontas: topo no cabeçalho, base no último bullet. */
+    .duel-head,.duel-item{
+      position:relative; z-index:1;
+    }
+    .duel-head.bad,.duel-item.bad{
+      grid-column:1;
+      background:var(--crimson-soft);
+      border-left:1px solid hsl(352,32%,88%);
+      border-right:1px solid hsl(352,32%,88%);
+    }
+    .duel-head.good,.duel-item.good{
+      grid-column:2;
+      background:linear-gradient(158deg, var(--primary-light) -40%, var(--primary) 45%, var(--primary-dark) 130%);
+      border-left:1px solid hsla(160,70%,55%,.32);
+      border-right:1px solid hsla(160,70%,55%,.32);
+    }
+    /* pontas arredondadas */
+    .duel-head{ border-top:1px solid transparent; border-radius:var(--radius-lg) var(--radius-lg) 0 0; }
+    .duel-head.bad{ border-top-color:hsl(352,32%,88%); }
+    .duel-head.good{ border-top-color:hsla(160,70%,55%,.32); }
+    .duel-item.last{ border-radius:0 0 var(--radius-lg) var(--radius-lg); border-bottom:1px solid transparent; }
+    .duel-item.last.bad{ border-bottom-color:hsl(352,32%,88%); }
+    .duel-item.last.good{ border-bottom-color:hsla(160,70%,55%,.32); }
+    /* sombra só no lado bom, para ele avançar */
+    .duel-head.good,.duel-item.good{ box-shadow:0 14px 40px -20px hsla(219,60%,15%,.5); }
+
+    /* cabeçalhos */
+    .duel-head{ padding:32px 28px 18px; }
+    .duel-head.good{ color:#fff; }
+    .duel-head .tag{
+      display:inline-flex; align-items:center; gap:.4em;
+      font-family:var(--font-num); font-weight:700; font-size:.74rem;
+      letter-spacing:.1em; text-transform:uppercase; padding:6px 14px;
+      border-radius:var(--radius-pill); margin-bottom:10px;
+    }
+    .duel-head.bad .tag{ background:hsl(352,45%,90%); color:var(--crimson-dark); }
+    .duel-head.good .tag{ background:var(--gold); color:#fff; }
+    .duel-head h3{ font-family:var(--font-body); font-weight:700; font-size:1.36rem; letter-spacing:-.02em; margin-bottom:4px; }
+    .duel-head.bad h3{ color:var(--crimson-dark); }
+    .duel-head .cap{ font-size:.94rem; }
+    .duel-head.bad .cap{ color:hsl(352,18%,48%); }
+    .duel-head.good .cap{ color:hsla(212,40%,88%,.85); }
+
+    /* ---- cada BULLET é uma célula do grid; o par divide a mesma linha ---- */
+    .duel-item{
+      position:relative; z-index:1;
+      display:flex; gap:12px; align-items:flex-start;
+      padding:13px 28px; font-size:1rem; line-height:1.5;
+      /* estado inicial do dominó */
+      opacity:0; transition:opacity .55s ease, transform .55s cubic-bezier(.2,.7,.3,1);
+    }
+    .duel-item.bad{  grid-column:1; transform:translateX(-16px); }
+    .duel-item.good{ grid-column:2; transform:translateX(16px); color:#fff; }
+    /* o par acende junto quando a linha entra na tela */
+    .duel-item.lit{ opacity:1; transform:none; }
+    /* último bullet ganha o respiro de baixo do card */
+    .duel-item.last{ padding-bottom:32px; }
+
+    /* lado da DOR: carmim apagado — precisa pesar, não brilhar */
+    .duel-item.bad{ color:hsl(352,12%,50%); }
+    .duel-item.bad .txt{ text-decoration:line-through; text-decoration-color:hsla(352,40%,55%,.45); text-decoration-thickness:1px; }
+    .duel-item .txt{ flex:1; text-wrap:pretty; }
+    .duel-item .ic{
+      flex:none; width:24px; height:24px; border-radius:50%;
+      display:grid; place-items:center; font-weight:800; font-size:.85rem; margin-top:2px;
+    }
+    .duel-item.bad .ic{ background:hsl(352,40%,90%); color:var(--crimson); }
+    .duel-item.good .ic{
+      background:var(--gold); color:#fff;
+      box-shadow:0 2px 8px hsla(160,70%,25%,.4);
+    }
+    .duel-item.good b{
+      color:var(--gold-light); font-weight:700; white-space:nowrap;
+      text-decoration:underline; text-decoration-color:hsla(157,72%,58%,.55);
+      text-decoration-thickness:2px; text-underline-offset:3px;
+      -webkit-box-decoration-break:clone; box-decoration-break:clone;
+    }
+
+    @media (prefers-reduced-motion: reduce){
+      .duel-bg.good::after{ animation:none; }
+      .duel-item{ opacity:1; transform:none; transition:none; }
+    }
+
+    /* ============================================================
+       4. VEJA POR DENTRO
+    ============================================================ */
+    .inside{ background:var(--white); }
+
+    .flip-wrap{ max-width:940px; margin:0 auto 54px; }
+    /* moldura azul: o flipbook é o herói da seção e precisa se destacar
+       do branco à volta. */
+    .flip-embed{
+      background:linear-gradient(150deg,var(--hi),var(--hi-deep));
+      padding:16px; border-radius:var(--radius-lg);
+      box-shadow:var(--shadow-large);
+    }
+    .flip-embed .fp-iframe{
+      display:block; width:100%; height:640px; border:none;
+      border-radius:var(--radius-md); background:#ffffff;
+    }
+    .flip-hint{
+      text-align:center; margin-top:16px;
+      color:var(--text-muted); font-size:.95rem;
+    }
+
+    .page-marquee{ display:flex; flex-direction:column; gap:10px; }
+    .pm-row{
+      overflow-x:clip; overflow-y:visible;
+      -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);
+      mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);
+    }
+    .pm-track{ display:flex; gap:26px; width:max-content; will-change:transform; padding:14px 0; }
+    .pm-left{ animation:pm-scroll-left 34s linear infinite; }
+    .pm-right{ animation:pm-scroll-right 34s linear infinite; }
+    .pm-slow{ animation-duration:42s; }
+    .page-marquee:hover .pm-track{ animation-play-state:paused; }
+    .pm-img{
+      display:block; height:580px; width:auto; flex:none;
+      border-radius:var(--radius-md); border:1px solid var(--border);
+      box-shadow:0 8px 22px hsla(219,30%,20%,.14); object-fit:contain; background:#ffffff;
+    }
+    @keyframes pm-scroll-left{
+      from{ transform:translateX(0); } to{ transform:translateX(-50%); }
+    }
+    @keyframes pm-scroll-right{
+      from{ transform:translateX(-50%); } to{ transform:translateX(0); }
+    }
+    @media (prefers-reduced-motion:reduce){
+      .pm-track{ animation:none; }
+      .pm-row{ overflow-x:auto; }
+    }
+
+    /* A seção é branca, então o CTA do meio é o bloco de cor: puxa o olho
+       para o botão sem transformar a seção inteira em destaque. */
+    .mid-cta{
+      margin-top:48px; text-align:center;
+      background:
+        radial-gradient(700px 300px at 50% -20%, var(--hi-lift), transparent 62%),
+        linear-gradient(160deg, var(--hi), var(--hi-deep));
+      border-radius:var(--radius-lg); padding:40px 30px;
+      box-shadow:var(--shadow-large);
+    }
+    .mid-cta p{ font-weight:600; font-size:1.14rem; color:#fff; margin-bottom:6px; }
+    .mid-cta p strong{ color:var(--gold-light); }
+    .mid-cta .small{ font-size:.94rem; color:hsla(212,36%,86%,.75); margin-bottom:22px; }
+    .mid-cta .btn{
+      background:linear-gradient(135deg,var(--buy),var(--buy-dark));
+      color:#fff; box-shadow:0 14px 34px hsla(140,88%,28%,.36);
+    }
+
+    /* ============================================================
+       5. PRA QUEM É
+    ============================================================ */
+    .personas{ background:var(--white); }
+    .grid-persona{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+    .persona-card{
+      background:#fff; border:1px solid var(--border); border-radius:var(--radius-lg);
+      padding:32px 26px; text-align:center; transition:var(--transition); position:relative;
+    }
+    .persona-card:hover{ transform:translateY(-6px); box-shadow:var(--shadow-medium); }
+    .persona-card .ic{
+      width:64px; height:64px; margin:0 auto 18px; border-radius:50%;
+      display:grid; place-items:center; font-size:1.8rem; color:#fff;
+      background:linear-gradient(135deg,var(--primary-light),var(--primary-dark));
+    }
+    .persona-card:nth-child(2) .ic{ background:linear-gradient(135deg,var(--gold),var(--gold-dark)); color:#fff; }
+    .persona-card:nth-child(3) .ic{ background:linear-gradient(135deg,var(--olive-light),var(--olive)); }
+    .persona-card h3{ font-family:var(--font-body); font-weight:700; font-size:1.2rem; letter-spacing:-.015em; color:var(--text-dark); margin-bottom:10px; }
+    .persona-card p{ font-size:1rem; color:var(--text-body); line-height:1.6; }
+    .persona-extra{
+      margin-top:26px; text-align:center; font-size:1rem; color:var(--olive); font-weight:600;
+    }
+    .persona-extra span{ color:var(--primary); }
+
+    /* ============================================================
+       6. BÔNUS
+    ============================================================ */
+    /* .bonus = seção de DESTAQUE (fundo herdado da regra do topo) */
+    .bonus{ position:relative; isolation:isolate; overflow:hidden; }
+    /* PROFUNDIDADE: camadas sobre o degradê base — um brilho verde que sobe
+       de baixo, um facho azul-claro no alto e um vinhete que escurece as
+       bordas. Juntas dão volume ao fundo, em vez de um azul chapado. */
+    .bonus::before{
+      content:""; position:absolute; inset:0; z-index:-1; pointer-events:none;
+      background:
+        radial-gradient(680px 420px at 50% 118%, hsla(140,84%,42%,.20), transparent 70%),
+        radial-gradient(560px 300px at 12% -8%, hsla(212,70%,60%,.22), transparent 72%),
+        radial-gradient(1200px 700px at 50% 50%, transparent 55%, hsla(219,66%,8%,.55) 100%);
+    }
+    /* textura pontilhada sutil, quase imperceptível, que "segura" a luz */
+    .bonus::after{
+      content:""; position:absolute; inset:0; z-index:-1; pointer-events:none; opacity:.5;
+      background-image:radial-gradient(hsla(0,0%,100%,.05) 1px, transparent 1.4px);
+      background-size:22px 22px;
+      -webkit-mask-image:radial-gradient(900px 600px at 50% 40%, #000, transparent 80%);
+      mask-image:radial-gradient(900px 600px at 50% 40%, #000, transparent 80%);
+    }
+    .bonus .container{ position:relative; z-index:1; }
+    .bonus .section-head .eyebrow{ color:var(--gold-light); }
+    .bonus .section-head h2{ color:#fff; }
+    /* título de uma cor só: o .hl herda o branco do h2 */
+    .grid-bonus{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; padding-top:56px; }
+    .bonus-card{
+      background:#fff; border:1px solid var(--border);
+      border-radius:var(--radius-lg); padding:64px 26px 28px; transition:var(--transition);
+      display:flex; flex-direction:column;
+      box-shadow:var(--shadow-medium);
+    }
+    .bonus-card:hover{ transform:translateY(-8px); box-shadow:var(--shadow-large); border-color:var(--gold); }
+    /* MOCKUP 100% FLUTUANTE — sem moldura/fundo, estoura para fora do card.
+       Sem o badge acima, o topo do card ganha respiro próprio (padding-top). */
+    .bonus-card .cover{
+      aspect-ratio:16/10; margin:-52px 0 14px;
+      background:transparent; border:none; box-shadow:none; overflow:visible;
+      display:grid; place-items:center;
+    }
+    .bonus-card .cover img{
+      width:112%; max-width:none; height:auto; object-fit:contain;
+      filter:drop-shadow(0 18px 26px hsla(219,45%,12%,.32));
+      transition:transform .45s cubic-bezier(.2,.7,.3,1);
+    }
+    .bonus-card:hover .cover img{ transform:translateY(-6px) scale(1.04); }
+    .bonus-card h3{ font-family:var(--font-serif); font-weight:600; font-size:1.34rem; color:var(--primary); margin-bottom:8px; line-height:1.25; }
+    .bonus-card p{ font-size:.96rem; color:var(--text-body); line-height:1.5; flex:1; }
+    .bonus-price{
+      margin-top:18px; padding-top:16px; border-top:1px solid var(--border);
+      display:flex; align-items:center; justify-content:space-between;
+    }
+    .bonus-price s{ color:var(--crimson); font-size:.95rem; font-weight:600; }
+    .bonus-price .free{
+      font-family:var(--font-num); font-weight:800; font-size:.82rem;
+      letter-spacing:.05em; color:#fff; background:linear-gradient(135deg,var(--buy),var(--buy-dark));
+      padding:5px 12px; border-radius:var(--radius-pill); box-shadow:0 8px 20px hsla(140,88%,28%,.3);
+    }
+    /* Fecho da seção de bônus */
+    .bonus-final{
+      margin-top:54px; max-width:640px; margin-inline:auto;
+      text-align:center; position:relative; isolation:isolate;
+      border-radius:var(--radius-lg); padding:40px 34px 38px;
+      background:#fff; border:1px solid var(--border);
+      box-shadow:var(--shadow-large); overflow:hidden;
+    }
+    .bonus-final::after{
+      content:""; position:absolute; top:0; bottom:0; left:-60%; width:45%; z-index:-1;
+      background:linear-gradient(100deg, transparent, hsla(140,70%,70%,.14), transparent);
+      transform:skewX(-18deg); animation:bonus-shine 5.5s ease-in-out infinite;
+    }
+    @keyframes bonus-shine{ 0%,60%{ left:-60%; } 100%{ left:130%; } }
+
+    .bonus-final-badge{
+      display:inline-flex; align-items:center; gap:.5em;
+      font-family:var(--font-num); font-weight:800; font-size:.78rem;
+      letter-spacing:.06em; text-transform:uppercase;
+      color:#fff; background:linear-gradient(135deg,var(--primary-light),var(--primary-dark));
+      padding:7px 16px; border-radius:var(--radius-pill); margin-bottom:18px;
+      box-shadow:var(--shadow-medium); animation:badge-bob 2.6s ease-in-out infinite;
+    }
+    @keyframes badge-bob{ 0%,100%{ transform:translateY(0); } 50%{ transform:translateY(-4px); } }
+
+    .bonus-sum{
+      text-align:center; font-weight:600;
+      font-size:1.16rem; color:var(--text-dark); margin:0 0 26px;
+    }
+    .bonus-sum .was{ color:var(--crimson); font-weight:600; text-decoration-thickness:2px; }
+    .bonus-sum strong{ color:var(--buy-dark); font-weight:700; }
+
+    .bonus-cta{ animation:pulse 2.4s infinite; }
+    .bonus-final-note{
+      display:block; margin-top:16px; font-size:.86rem;
+      color:var(--text-muted); font-weight:500;
+    }
+    @media (prefers-reduced-motion: reduce){
+      .bonus-final::after,.bonus-final-badge,.bonus-cta{ animation:none; }
+    }
+
+    /* ============================================================
+       7. DEPOIMENTOS
+    ============================================================ */
+    .testi{ background:var(--white); }
+    .grid-testi{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+    .testi-card{
+      background:#fff; border:1px solid var(--border);
+      border-radius:var(--radius-lg); padding:34px 28px; transition:var(--transition);
+      display:flex; flex-direction:column; align-items:center; text-align:center;
+    }
+    .testi-card:hover{ transform:translateY(-5px); box-shadow:var(--shadow-medium); }
+    .testi-head{ display:flex; flex-direction:column; align-items:center; gap:4px; margin-bottom:16px; }
+    .testi-head .avatar{
+      width:82px; height:82px; border-radius:50%; object-fit:cover;
+      border:3px solid #fff; box-shadow:0 4px 14px hsla(219,30%,25%,.16);
+      margin-bottom:12px;
+    }
+    .testi-head .name{ font-family:var(--font-num); font-weight:700; color:var(--text-dark); font-size:1.05rem; }
+    .testi-head .meta{ font-size:.85rem; color:var(--text-muted); }
+    .testi-head .verified{ color:var(--olive-light); font-weight:700; }
+    .testi-card .stars{ color:var(--gold); letter-spacing:2px; margin:6px 0 16px; font-size:1.05rem; }
+    .testi-card .quote{ font-size:1rem; color:var(--text-body); line-height:1.65; }
+    .testi-card .quote strong{
+      color:var(--text-dark); font-weight:700;
+      text-decoration:underline; text-decoration-color:hsla(160,70%,40%,.5);
+      text-decoration-thickness:2px; text-underline-offset:3px;
+      -webkit-box-decoration-break:clone; box-decoration-break:clone;
+    }
+
+    /* ============================================================
+       8. OFERTA
+    ============================================================ */
+    /* .offer = seção de DESTAQUE (fundo herdado da regra do topo) */
+    .offer .section-head .eyebrow{ color:var(--gold-light); }
+    .offer .section-head h2{ color:#fff; }
+    /* título de uma cor só: o .hl herda o branco do h2 */
+    .offer-grid{ display:grid; grid-template-columns:.85fr 1.15fr; gap:26px; align-items:stretch; margin-top:8px; }
+    .plan{
+      background:#fff; border:1px solid var(--border); border-radius:var(--radius-lg);
+      padding:34px 30px; display:flex; flex-direction:column; box-shadow:var(--shadow-subtle);
+    }
+    /* card básico recua sobre o fundo azul (destaca o VIP branco) */
+    .plan.basic{
+      background:hsla(0,0%,100%,.07); border-color:hsla(212,40%,80%,.2);
+      box-shadow:none; -webkit-backdrop-filter:blur(2px); backdrop-filter:blur(2px);
+    }
+    .plan.basic h3{ color:#fff; }
+    .plan.basic .psub{ color:hsla(212,36%,86%,.75); }
+    .plan.basic .price{ color:#fff; }
+    .plan.basic li{ color:hsla(212,40%,92%,.9); }
+    .plan.basic li.yes .ic{ background:var(--buy); color:#fff; }
+    .plan.basic li.no{ color:hsla(212,25%,80%,.5); }
+    .plan.basic li.no .ic{ background:hsla(0,0%,100%,.1); color:hsla(212,25%,80%,.55); }
+    .plan.basic .btn-ghost{ color:#fff; border-color:hsla(212,40%,85%,.35); }
+    .plan.basic .btn-ghost:hover{ border-color:var(--gold-light); background:hsla(0,0%,100%,.08); }
+    .plan h3{ font-family:var(--font-body); font-weight:700; font-size:1.36rem; letter-spacing:-.02em; color:var(--text-dark); }
+    .plan .psub{ color:var(--text-muted); font-size:.94rem; margin-top:4px; margin-bottom:20px; }
+    .plan .price{ font-family:var(--font-num); font-weight:800; color:var(--text-dark); font-size:2.4rem; line-height:1; margin-bottom:4px; }
+    .plan ul{ list-style:none; display:flex; flex-direction:column; gap:12px; margin:22px 0; flex:1; }
+    /* A seção .offer é escura e define color:#fff. O card VIP é BRANCO, então
+       precisa reverter a cor de texto — sem isso a lista some no fundo do card. */
+    .plan li{ display:flex; gap:11px; align-items:flex-start; font-size:.98rem; line-height:1.45; color:var(--text-body); }
+    .plan li .txt{ flex:1; text-wrap:pretty; }
+    .plan li strong{ color:var(--text-dark); font-weight:700; }
+    /* checks VIVOS: verde cheio com "✓" branco, em vez do verde lavado */
+    .plan li .ic{ flex:none; width:22px; height:22px; border-radius:50%; display:grid; place-items:center; font-size:.78rem; font-weight:800; margin-top:1px; }
+    .plan li.yes .ic{ background:var(--buy); color:#fff; box-shadow:0 2px 8px hsla(140,88%,28%,.35); }
+    .plan li.no{ color:var(--text-muted); }
+    .plan li.no .ic{ background:var(--crimson); color:#fff; }
+
+    .plan.vip{
+      border:2px solid var(--gold); box-shadow:var(--shadow-large); position:relative;
+      background:#fff; padding-top:46px; text-align:center;
+    }
+    .plan.vip .ribbon{
+      position:absolute; top:0; left:50%; transform:translate(-50%,-50%);
+      display:inline-flex; align-items:center; gap:.4em; white-space:nowrap;
+      background:linear-gradient(90deg,var(--gold),var(--gold-dark)); color:#fff;
+      font-family:var(--font-num); font-weight:800; font-size:.74rem; letter-spacing:.08em;
+      text-transform:uppercase; padding:9px 22px; border-radius:var(--radius-pill);
+      box-shadow:var(--shadow-gold);
+    }
+    .plan.vip h3{ margin-top:2px; }
+    .plan.vip .psub{ margin-left:auto; margin-right:auto; }
+    .plan.vip .plan-mockup{
+      display:block; width:100%; max-width:420px; margin:6px auto 20px; height:auto;
+    }
+    .plan.vip .price-row{ display:flex; flex-direction:column; align-items:center; gap:2px; }
+    .plan.vip .anchor{ color:var(--crimson); font-size:1.05rem; font-weight:600; }
+    .plan.vip .price{ color:var(--primary); font-size:3rem; }
+    .plan.vip .installment{ font-family:var(--font-num); font-weight:600; color:var(--olive); font-size:.98rem; margin-top:6px; text-align:center; }
+    /* o card é centralizado, MAS a lista fica alinhada à esquerda */
+    .plan.vip ul{ text-align:left; }
+    /* o check do VIP usa o mesmo verde vivo de .plan li.yes .ic */
+    .offer-secure{ margin-top:16px; text-align:center; font-size:.85rem; color:var(--text-muted); display:flex; align-items:center; justify-content:center; gap:8px; flex-wrap:wrap; }
+
+    /* ============================================================
+       9. GARANTIA
+    ============================================================ */
+    .guarantee{ background:var(--white); }
+    .guarantee-box{
+      max-width:720px; margin:0 auto; text-align:center;
+      background:#fff; border:2px solid var(--gold); border-radius:var(--radius-lg);
+      padding:48px 40px; position:relative; box-shadow:var(--shadow-medium);
+    }
+    .seal-days{
+      width:118px; height:118px; margin:0 auto 24px; border-radius:50%;
+      background:linear-gradient(135deg,var(--gold),var(--gold-dark));
+      color:#fff; display:flex; flex-direction:column;
+      align-items:center; justify-content:center; box-shadow:var(--shadow-gold);
+      border:4px solid #fff;
+    }
+    .seal-days .n{ font-family:var(--font-num); font-weight:800; font-size:2.6rem; line-height:1; }
+    .seal-days .l{ font-family:var(--font-num); font-weight:700; font-size:.72rem; letter-spacing:.14em; text-transform:uppercase; }
+    .guarantee-box h2{ font-family:var(--font-body); font-weight:700; font-size:1.6rem; letter-spacing:-.02em; color:var(--text-dark); margin-bottom:14px; }
+    .guarantee-box p{ font-size:1.06rem; color:var(--text-body); }
+    .guarantee-box p strong{ color:var(--primary); }
+
+    /* ============================================================
+       10. FAQ
+    ============================================================ */
+    .faq{ background:var(--white); }
+    .faq-list{ max-width:720px; margin:0 auto; display:flex; flex-direction:column; gap:14px; }
+    .faq-item{ background:hsl(217,30%,98%); border:1px solid var(--border); border-radius:var(--radius-md); overflow:hidden; transition:var(--transition); }
+    .faq-item[open]{ background:#fff; box-shadow:var(--shadow-subtle); border-color:var(--gold); }
+    .faq-item summary{
+      list-style:none; cursor:pointer; padding:22px 26px;
+      font-family:var(--font-num); font-weight:700; color:var(--text-dark);
+      font-size:1.06rem; display:flex; justify-content:space-between; align-items:center; gap:16px;
+    }
+    .faq-item summary::-webkit-details-marker{ display:none; }
+    .faq-item summary .plus{ flex:none; color:var(--primary); font-size:1.5rem; transition:transform .3s; line-height:1; }
+    .faq-item[open] summary .plus{ transform:rotate(45deg); }
+    .faq-item .answer{ padding:0 26px 24px; color:var(--text-body); font-size:1rem; line-height:1.6; }
+
+    /* ============================================================
+       11. CTA FINAL
+    ============================================================ */
+    /* fundo de DESTAQUE herdado da regra do topo */
+    .final{ text-align:center; }
+    .final .eyebrow{ color:var(--gold-light); font-family:var(--font-num); font-weight:700; letter-spacing:.16em; text-transform:uppercase; font-size:.75rem; }
+    .final h2{ font-family:var(--font-body); font-weight:800; font-size:clamp(1.9rem,5vw,3rem); line-height:1.18; letter-spacing:-.03em; margin:16px auto 18px; max-width:640px; }
+    /* título de uma cor só: o .hl herda o branco do h2 */
+    /* Urgência é trabalho do carmim: a pílula acende em vermelho sobre o azul,
+       em vez de repetir o dourado que já está no eyebrow e no título. */
+    .final p.urg{
+      display:inline-flex; align-items:center; gap:9px;
+      background:hsla(352,62%,44%,.22); border:1px solid hsla(352,58%,60%,.5);
+      color:hsl(352,72%,80%); border-radius:var(--radius-pill);
+      padding:10px 22px; font-weight:600; font-size:.96rem; margin-bottom:30px;
+    }
+
+    /* ============================================================
+       12. FOOTER
+    ============================================================ */
+    footer{ background:hsl(219,34%,9%); color:hsla(212,26%,80%,.7); padding:52px 0 40px; text-align:center; }
+    footer .brand{ font-family:var(--font-body); font-weight:700; letter-spacing:-.015em; color:var(--gold-light); font-size:1.18rem; margin-bottom:10px; }
+    footer .verse{ font-family:var(--font-serif); font-style:italic; color:var(--gold-light); margin-bottom:22px; max-width:520px; margin-inline:auto; }
+    footer .disclaimer{ font-size:.8rem; line-height:1.6; max-width:680px; margin:22px auto 0; color:hsla(212,20%,76%,.5); }
+    footer .copy{ font-size:.82rem; margin-top:18px; color:hsla(212,20%,76%,.6); }
+
+    /* ============================================================
+       MODAL DOWNSELL
+    ============================================================ */
+    .downsell-overlay{
+      position:fixed; inset:0; background:hsla(219,40%,8%,.72); backdrop-filter:blur(4px);
+      display:none; align-items:center; justify-content:center; padding:20px; z-index:120;
+    }
+    .downsell-overlay.open{ display:flex; }
+    .downsell-modal{
+      background:var(--bg-marfim); border-radius:var(--radius-lg); max-width:460px; width:100%;
+      padding:38px 32px; text-align:center; box-shadow:var(--shadow-large);
+      position:relative; border:2px solid var(--gold);
+      animation:pop .35s cubic-bezier(.2,.8,.3,1.2);
+    }
+    @keyframes pop{ from{ transform:scale(.9); opacity:0; } to{ transform:scale(1); opacity:1; } }
+    .downsell-mockup{
+      display:block; width:100%; max-width:260px; height:auto; margin:14px auto 4px;
+      filter:drop-shadow(0 14px 26px hsla(219,45%,15%,.24));
+    }
+    .downsell-modal .close{
+      position:absolute; top:14px; right:16px; background:none; border:none;
+      font-size:1.5rem; color:var(--text-muted); cursor:pointer; line-height:1;
+    }
+    .downsell-modal .dtag{
+      font-family:var(--font-num); font-weight:800; font-size:.74rem; letter-spacing:.1em;
+      text-transform:uppercase; color:var(--gold-dark); margin-bottom:10px;
+    }
+    .downsell-modal h3{ font-family:var(--font-body); font-weight:700; font-size:1.36rem; letter-spacing:-.02em; color:var(--primary); margin-bottom:12px; }
+    .downsell-modal p{ color:var(--text-body); font-size:1rem; margin-bottom:8px; }
+    .downsell-modal .dprice{ font-family:var(--font-num); font-weight:800; font-size:2.2rem; color:var(--olive); margin:14px 0 22px; }
+    .downsell-modal .dprice s{ font-size:1.1rem; color:var(--text-muted); font-weight:600; margin-right:8px; }
+    .downsell-modal .refuse{ display:block; margin-top:16px; font-size:.86rem; color:var(--text-muted); text-decoration:underline; }
+
+    /* ============================================================
+       REVEAL
+    ============================================================ */
+    .reveal{ opacity:0; transform:translateY(28px); transition:opacity .7s ease, transform .7s cubic-bezier(.2,.7,.3,1); }
+    .reveal.in{ opacity:1; transform:none; }
+    .delay-1{ transition-delay:.12s; }
+    .delay-2{ transition-delay:.24s; }
+    .delay-3{ transition-delay:.36s; }
+
+    @media (prefers-reduced-motion: reduce){
+      *{ animation:none !important; scroll-behavior:auto; }
+      .reveal{ opacity:1; transform:none; transition:none; }
+    }
+
+    /* ============================================================
+       RESPONSIVO
+    ============================================================ */
+    @media (max-width: 900px){
+      .offer-grid{ grid-template-columns:1fr; }
+      .flip-embed .fp-iframe{ height:520px; }
+      .pm-img{ height:460px; }
+    }
+    @media (max-width: 768px){
+      section{ padding:64px 0; }
+      .grid-desire,.grid-persona,.grid-bonus,.grid-testi{ grid-template-columns:1fr; }
+      /* COMPARATIVO no mobile: os 2 lados viram 2 BLOCOS empilhados —
+         primeiro o card "antes" (cabeçalho + suas 5 dores), depois o card
+         "depois" (cabeçalho + suas 5 soluções). O markup continua intercalado
+         (bad, good, bad, good…) para o desktop; aqui o `order` reagrupa cada
+         lado numa coluna única. */
+      .compare-duel{
+        grid-template-columns:1fr;
+        display:flex; flex-direction:column; gap:0;
+      }
+      /* lado da dor = ordens 1..6 | lado da solução = ordens 11..16 */
+      .duel-head.bad { order:1; }
+      .duel-head.good{ order:11; }
+      .duel-item.bad { order:2; }
+      .duel-item.good{ order:12; }
+
+      /* ---- HIERARQUIA: o "antes" RECUA, o "depois" AVANÇA ----
+         Os 2 blocos tinham o mesmo peso e só mudavam de cor, então liam-se
+         como irmãos. O contraste agora é construído em várias dimensões ao
+         mesmo tempo: largura, elevação, saturação, densidade e tipografia. */
+
+      /* BLOCO ANTES — encolhido, dessaturado, sem elevação: um rascunho */
+      .duel-head.bad, .duel-item.bad{
+        width:88%; margin-left:auto; margin-right:auto;
+        background:hsla(219,16%,94%,.6);
+        border-color:hsl(219,16%,89%);
+        opacity:.78;
+      }
+      .duel-head.bad{ border-radius:var(--radius-md) var(--radius-md) 0 0; padding:20px 18px 10px; }
+      .duel-head.bad .tag{ font-size:.62rem; padding:4px 10px; }
+      .duel-head.bad h3{ font-size:1.05rem; }
+      .duel-head.bad .cap{ font-size:.82rem; }
+      .duel-item.bad{ padding:9px 18px; font-size:.88rem; }
+      .duel-item.bad .ic{ width:19px; height:19px; font-size:.7rem; }
+      .duel-item.last.bad{
+        border-radius:0 0 var(--radius-md) var(--radius-md);
+        padding-bottom:18px;
+      }
+
+      /* seta de virada: marca a passagem de um estado para o outro */
+      .duel-item.last.bad::after{
+        content:"↓";
+        position:absolute; left:50%; bottom:-34px; transform:translateX(-50%);
+        font-size:1.5rem; line-height:1; color:var(--gold);
+        opacity:.55;
+      }
+
+      /* BLOCO DEPOIS — largura cheia, elevado, dourado: o protagonista */
+      .duel-head.good, .duel-item.good{
+        width:100%;
+        border-left-color:hsla(160,70%,55%,.55);
+        border-right-color:hsla(160,70%,55%,.55);
+      }
+      .duel-head.good{
+        margin-top:52px;                    /* respiro p/ a seta de virada */
+        border-radius:var(--radius-lg) var(--radius-lg) 0 0;
+        border-top-color:hsla(160,70%,55%,.55);
+        padding:30px 22px 16px;
+      }
+      .duel-item.good{ padding:14px 22px; font-size:1rem; }
+      .duel-item.last.good{
+        border-radius:0 0 var(--radius-lg) var(--radius-lg);
+        border-bottom-color:hsla(160,70%,55%,.55);
+        padding-bottom:30px;
+      }
+      /* elevação: só o card bom projeta sombra — é o que o faz "subir" */
+      .duel-head.good, .duel-item.good{
+        box-shadow:0 22px 50px -26px hsla(219,60%,15%,.55);
+      }
+      .duel-head.good h3{ font-size:1.42rem; }
+
+      /* estado inicial do dominó (o transform é reaplicado por lado acima) */
+      .duel-item{ transform:translateY(14px); }
+      .duel-item.lit{ transform:none; }
+
+      .desire-card--wide{ grid-column:auto; display:block; }
+      .desire-card--wide .card-img{
+        width:calc(100% + 52px); flex:none; margin:-30px -26px 22px;
+        aspect-ratio:1 / 1.414; align-self:auto;
+        border-right:none; border-bottom:1px solid var(--border);
+        -webkit-mask-image:linear-gradient(180deg,#000 78%,transparent);
+        mask-image:linear-gradient(180deg,#000 78%,transparent);
+      }
+      /* respiro extra p/ os mockups flutuantes dos bônus empilhados */
+      .grid-bonus{ row-gap:68px; }
+    }
+    @media (max-width: 560px){
+      .flip-embed{ padding:10px; }
+      .flip-embed .fp-iframe{ height:440px; }
+      .pm-img{ height:340px; }
+      .hero h1 .hl{ white-space:normal; }
+      .btn-lg{ width:100%; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 0. TOPBAR (marquee) -->
+  <div class="topbar" aria-label="Destaques do produto">
+    <div class="topbar-track" id="topbarTrack">
+      <div class="topbar-seq">
+        <span class="tb-item">✝ Biblioteca de Esboços de Pregação</span>
+        <span class="tb-star">✦</span>
+        <span class="tb-item">📖 83 Esboços Completos</span>
+        <span class="tb-star">✦</span>
+        <span class="tb-item">🙌 Para Quem Ministra a Jovens</span>
+        <span class="tb-star">✦</span>
+        <span class="tb-item">🕊️ Fiel ao Texto Bíblico</span>
+        <span class="tb-star">✦</span>
+        <span class="tb-item">⚡ Acesso Imediato em PDF</span>
+        <span class="tb-star">✦</span>
+        <span class="tb-item">🛡️ Garantia de 7 Dias</span>
+        <span class="tb-star">✦</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1. HERO -->
+  <header class="hero">
+    <div class="container">
+      <div class="hero-stack">
+        <h1 class="reveal in">
+          <span class="hl-gold">83 esboços bíblicos</span> para pregar aos jovens que lutam contra a
+          <span class="hl">ansiedade</span>
+        </h1>
+
+        <p class="sub reveal in delay-1">
+          Uma biblioteca com <strong>83 esboços completos</strong> — texto bíblico, três pontos,
+          aplicação e perguntas — para você preparar a mensagem em minutos, não em horas.
+        </p>
+
+        <div class="book-stage reveal in delay-1">
+          <div class="book-glow"></div>
+          <img src="assets/hero-mockup.png" class="hero-mockup"
+               alt="83 Esboços Bíblicos para Jovens que Lutam contra a Ansiedade — mockup do e-book, versão para celular e páginas internas"
+               fetchpriority="high" />
+        </div>
+
+        <div class="mechanism reveal in delay-2">
+          ✦ <span>1 Tema → 1 Texto Bíblico → 3 Pontos → 1 <b>Aplicação Prática</b></span>
+        </div>
+
+        <div class="hero-cta reveal in delay-2">
+          <a href="#comprar" class="btn btn-lg">Quero os meus 83 esboços <span class="arrow">➔</span></a>
+        </div>
+
+        <div class="hero-note reveal in delay-3">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 2l7 3v6c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V5l7-3z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Acesso imediato em PDF • use no celular, no tablet ou impresso
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. VITRINE DE DESEJO -->
+  <section class="vitrine">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">O que você vai encontrar</span>
+        <h2>Cada luta do jovem vira um <span class="hl">esboço pronto para ministrar</span></h2>
+        <div class="rule"></div>
+        <p>Veja páginas reais do material: cada tema com texto bíblico, objetivo, três pontos, aplicação e perguntas de reflexão.</p>
+      </div>
+
+      <div class="grid-desire">
+        <div class="desire-card reveal">
+          <img src="assets/esboco-ansiedade-controle.png" class="card-img" loading="lazy"
+               alt="Prévia do Esboço 3 — Ansiedade Não Precisa Controlar Sua Vida, baseado em Filipenses 4:6-7" />
+          <span class="verse">Bloco 1 • Esboço 3</span>
+          <h3>Ansiedade não precisa controlar sua vida</h3>
+          <p>A ansiedade é real, mas não é definitiva: Deus convida à entrega, à oração e a uma paz que guarda o coração.</p>
+          <span class="quote">“Não andeis ansiosos de coisa alguma… e a paz de Deus, que excede todo entendimento, guardará o vosso coração.” — Filipenses 4:6-7</span>
+        </div>
+        <div class="desire-card reveal delay-1">
+          <img src="assets/esboco-um-dia-de-cada-vez.png" class="card-img" loading="lazy"
+               alt="Prévia do Esboço 7 — Vivendo Um Dia de Cada Vez, baseado em Lamentações 3:22-23" />
+          <span class="verse">Bloco 1 • Esboço 7</span>
+          <h3>Vivendo um dia de cada vez</h3>
+          <p>Para o jovem que carrega o amanhã hoje: confiar em Deus dia após dia e recomeçar a cada manhã.</p>
+          <span class="quote">“As misericórdias do Senhor… renovam-se cada manhã; grande é a tua fidelidade.” — Lamentações 3:22-23</span>
+        </div>
+        <div class="desire-card reveal delay-2">
+          <img src="assets/esboco-paz-de-cristo.png" class="card-img" loading="lazy"
+               alt="Prévia do Esboço 8 — O Coração Ansioso e a Paz de Cristo, baseado em Colossenses 3:15" />
+          <span class="verse">Bloco 1 • Esboço 8</span>
+          <h3>O coração ansioso e a paz de Cristo</h3>
+          <p>Uma paz que o mundo não pode dar e que governa pensamentos, decisões e reações — com a gratidão como clima.</p>
+          <span class="quote">“E a paz de Cristo… domine em seus corações. E sejam gratos.” — Colossenses 3:15</span>
+        </div>
+        <div class="desire-card reveal">
+          <img src="assets/esboco-medo-de-fracassar.png" class="card-img" loading="lazy"
+               alt="Prévia do Esboço 12 — O Medo de Fracassar, baseado em Josué 1:9" />
+          <span class="verse">Bloco 2 • Esboço 12</span>
+          <h3>O medo de fracassar</h3>
+          <p>O medo que paralisa, adia decisões e sussurra mentiras — confrontado pela promessa de que Deus vai junto.</p>
+          <span class="quote">“Nem te deixarei, nem te desampararei. Sê forte e corajoso.” — Josué 1:9</span>
+        </div>
+        <div class="desire-card reveal delay-1 desire-card--wide">
+          <img src="assets/capa-83-esbocos.png" class="card-img" loading="lazy"
+               alt="Capa do e-book 83 Esboços Bíblicos para Jovens que Lutam contra a Ansiedade" />
+          <div>
+            <span class="verse">Todos os 83</span>
+            <h3>Um ano inteiro de mensagens</h3>
+            <p>Nenhum tema fica de fora: <strong>os 83 esboços</strong> organizados em blocos, do medo do futuro às dúvidas espirituais.</p>
+            <span class="quote">“Lançando sobre ele toda a vossa ansiedade, porque ele tem cuidado de vós.” — 1 Pedro 5:7</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="desire-strip reveal">
+        <span class="ds-icon">❦</span>
+        <p class="ds-text">
+          <strong>83 temas.</strong> 83 textos bíblicos. 83 aplicações práticas para
+          <span class="ds-underline">ministrar com profundidade</span> aos jovens da sua igreja.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. COMPARATIVO -->
+  <section class="compare">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Por que este material é diferente</span>
+        <h2>Preparar a mensagem <span class="hl">do zero</span> é uma coisa. <br>Com 83 esboços prontos é outra.</h2>
+        <div class="rule"></div>
+      </div>
+
+      <!-- Grade compartilhada: cada dor fica na MESMA linha da sua solução.
+           Os pares acendem em dominó conforme entram na tela. -->
+      <div class="compare-duel">
+        <!-- linha 1 — cabeçalhos -->
+        <div class="duel-head bad">
+          <span class="tag">✕ Sem direção</span>
+          <h3>Preparando na correria</h3>
+          <p class="cap">Boa vontade, mas sem estrutura e sem tempo.</p>
+        </div>
+        <div class="duel-head good">
+          <span class="tag">✓ Com os 83 esboços</span>
+          <h3>Com a biblioteca em mãos</h3>
+          <p class="cap">Cada tema já vem estruturado do texto à oração.</p>
+        </div>
+
+        <!-- par 1 -->
+        <div class="duel-item bad" data-label="Sem direção"><span class="ic">✕</span> <span class="txt">Horas garimpando conteúdo solto na internet</span></div>
+        <div class="duel-item good" data-label="Com os 83 esboços"><span class="ic">✓</span> <span class="txt">Estrutura pronta em <b>minutos</b>, não em horas</span></div>
+
+        <!-- par 2 -->
+        <div class="duel-item bad" data-label="Sem direção"><span class="ic">✕</span> <span class="txt">Repetir os mesmos temas de sempre</span></div>
+        <div class="duel-item good" data-label="Com os 83 esboços"><span class="ic">✓</span> <span class="txt"><b>83 temas</b> diferentes para o ano todo</span></div>
+
+        <!-- par 3 -->
+        <div class="duel-item bad" data-label="Sem direção"><span class="ic">✕</span> <span class="txt">Insegurança para falar de ansiedade</span></div>
+        <div class="duel-item good" data-label="Com os 83 esboços"><span class="ic">✓</span> <span class="txt">Abordagem <b>equilibrada</b> e fiel à Escritura</span></div>
+
+        <!-- par 4 -->
+        <div class="duel-item bad" data-label="Sem direção"><span class="ic">✕</span> <span class="txt">Mensagens desconectadas da vida do jovem</span></div>
+        <div class="duel-item good" data-label="Com os 83 esboços"><span class="ic">✓</span> <span class="txt">Aplicação ligada à <b>realidade do jovem</b></span></div>
+
+        <!-- par 5 -->
+        <div class="duel-item bad last" data-label="Sem direção"><span class="ic">✕</span> <span class="txt">Bloqueio na noite anterior ao culto</span></div>
+        <div class="duel-item good last" data-label="Com os 83 esboços"><span class="ic">✓</span> <span class="txt">Um ponto de partida <b>confiável</b> sempre à mão</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. VEJA POR DENTRO -->
+  <section class="inside">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Veja por dentro</span>
+        <h2>Como cada <span class="hl">esboço</span> foi preparado pra você</h2>
+        <div class="rule"></div>
+        <p>Uma estrutura clara que se repete nos 83 esboços — é só abrir e adaptar ao contexto da sua igreja.</p>
+      </div>
+
+      <div class="flip-wrap reveal">
+        <div class="flip-embed">
+          <iframe allowfullscreen allow="autoplay; fullscreen; clipboard-write"
+                  scrolling="no" class="fp-iframe" loading="lazy"
+                  title="Prévia real do e-book 83 Esboços Bíblicos para Jovens"
+                  src="https://heyzine.com/flip-book/bcec54bd52.html"></iframe>
+        </div>
+        <p class="flip-hint">Folheie as páginas reais do material — arraste ou use as setas. ✦</p>
+      </div>
+
+      <div class="page-marquee reveal" aria-label="Prévia de páginas reais do material">
+        <!-- Linha 1 — desliza para a esquerda -->
+        <div class="pm-row">
+          <div class="pm-track pm-left">
+            <img src="assets/inside/4.png" class="pm-img" loading="lazy" alt="Página do e-book 83 Esboços Bíblicos para Jovens" />
+            <img src="assets/inside/6.png" class="pm-img" loading="lazy" alt="Página do e-book 83 Esboços Bíblicos para Jovens" />
+            <img src="assets/inside/7.png" class="pm-img" loading="lazy" alt="Página do e-book 83 Esboços Bíblicos para Jovens" />
+            <img src="assets/inside/9.png" class="pm-img" loading="lazy" alt="Página do e-book 83 Esboços Bíblicos para Jovens" />
+            <!-- duplicata p/ loop contínuo -->
+            <img src="assets/inside/4.png" class="pm-img" loading="lazy" alt="" aria-hidden="true" />
+            <img src="assets/inside/6.png" class="pm-img" loading="lazy" alt="" aria-hidden="true" />
+            <img src="assets/inside/7.png" class="pm-img" loading="lazy" alt="" aria-hidden="true" />
+            <img src="assets/inside/9.png" class="pm-img" loading="lazy" alt="" aria-hidden="true" />
+          </div>
+        </div>
+
+        <!-- Linha 2 — desliza para a direita -->
+        <div class="pm-row">
+          <div class="pm-track pm-right">
+            <img src="assets/inside/10.png" class="pm-img" loading="lazy" alt="Página do e-book 83 Esboços Bíblicos para Jovens" />
+            <img src="assets/inside/11.png" class="pm-img" loading="lazy" alt="Página do e-book 83 Esboços Bíblicos para Jovens" />
+            <img src="assets/inside/12.png" class="pm-img" loading="lazy" alt="Página do e-book 83 Esboços Bíblicos para Jovens" />
+            <img src="assets/inside/13.png" class="pm-img" loading="lazy" alt="Página do e-book 83 Esboços Bíblicos para Jovens" />
+            <img src="assets/inside/10.png" class="pm-img" loading="lazy" alt="" aria-hidden="true" />
+            <img src="assets/inside/11.png" class="pm-img" loading="lazy" alt="" aria-hidden="true" />
+            <img src="assets/inside/12.png" class="pm-img" loading="lazy" alt="" aria-hidden="true" />
+            <img src="assets/inside/13.png" class="pm-img" loading="lazy" alt="" aria-hidden="true" />
+          </div>
+        </div>
+
+        <!-- Linha 3 — desliza para a esquerda (lenta) -->
+        <div class="pm-row">
+          <div class="pm-track pm-left pm-slow">
+            <img src="assets/inside/14.png" class="pm-img" loading="lazy" alt="Página do e-book 83 Esboços Bíblicos para Jovens" />
+            <img src="assets/inside/15.png" class="pm-img" loading="lazy" alt="Página do e-book 83 Esboços Bíblicos para Jovens" />
+            <img src="assets/inside/17.png" class="pm-img" loading="lazy" alt="Página do e-book 83 Esboços Bíblicos para Jovens" />
+            <img src="assets/inside/18.png" class="pm-img" loading="lazy" alt="Página do e-book 83 Esboços Bíblicos para Jovens" />
+            <img src="assets/inside/14.png" class="pm-img" loading="lazy" alt="" aria-hidden="true" />
+            <img src="assets/inside/15.png" class="pm-img" loading="lazy" alt="" aria-hidden="true" />
+            <img src="assets/inside/17.png" class="pm-img" loading="lazy" alt="" aria-hidden="true" />
+            <img src="assets/inside/18.png" class="pm-img" loading="lazy" alt="" aria-hidden="true" />
+          </div>
+        </div>
+      </div>
+
+      <div class="mid-cta reveal">
+        <p><strong>83 esboços</strong> prontos para consultar sempre que precisar ministrar.</p>
+        <p class="small">Você não começa mais do zero: abre, escolhe o tema e adapta à sua igreja.</p>
+        <a href="#comprar" class="btn btn-lg">Quero preparar minha próxima mensagem <span class="arrow">➔</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. PRA QUEM É -->
+  <section class="personas">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Feito para quem ensina</span>
+        <h2>Este material foi pensado <span class="hl">pra você</span></h2>
+        <div class="rule"></div>
+        <p>Se você prega, ensina ou discipula jovens, há 83 mensagens esperando por você.</p>
+      </div>
+
+      <div class="grid-persona">
+        <div class="persona-card reveal">
+          <div class="ic">✝</div>
+          <h3>Pastor e pregador</h3>
+          <p>Que precisa de temas atuais e biblicamente sólidos, sem gastar horas de pesquisa a cada semana.</p>
+        </div>
+        <div class="persona-card reveal delay-1">
+          <div class="ic">🙌</div>
+          <h3>Líder de jovens</h3>
+          <p>Que quer falar de ansiedade, medo e comparação com equilíbrio — e sem repetir sempre os mesmos assuntos.</p>
+        </div>
+        <div class="persona-card reveal delay-2">
+          <div class="ic">📖</div>
+          <h3>Professor de EBD</h3>
+          <p>Que busca uma estrutura organizada, com perguntas de reflexão prontas para conduzir a turma.</p>
+        </div>
+      </div>
+
+      <p class="persona-extra reveal">
+        E também para o <span>líder de célula</span> que precisa de material pronto para os encontros da semana. ✦
+      </p>
+    </div>
+  </section>
+
+  <!-- 6. BÔNUS -->
+  <section class="bonus">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Presentes especiais</span>
+        <h2>Você também recebe <span class="hl">3 bônus exclusivos</span></h2>
+        <div class="rule"></div>
+      </div>
+
+      <div class="grid-bonus">
+        <div class="bonus-card reveal">
+          <div class="cover">
+            <img src="assets/bonus-quebra-gelos.png" loading="lazy"
+                 alt="Bônus: 52 Quebra-Gelos para Cultos e Células de Jovens — mockup do e-book" />
+          </div>
+          <h3>52 Quebra-Gelos para Cultos e Células</h3>
+          <p>Atividades prontas para abrir a reunião e conectar os jovens ao tema já nos primeiros minutos.</p>
+          <div class="bonus-price"><s>R$ 47</s> <span class="free">VAI SAIR DE GRAÇA</span></div>
+        </div>
+        <div class="bonus-card reveal delay-1">
+          <div class="cover">
+            <img src="assets/bonus-slides-canva.png" loading="lazy"
+                 alt="Bônus: Kit de Slides para Pregações no Canva — mockup do e-book" />
+          </div>
+          <h3>Kit de Slides para Pregações</h3>
+          <p>Modelos editáveis no Canva para montar a apresentação da mensagem em poucos minutos.</p>
+          <div class="bonus-price"><s>R$ 37</s> <span class="free">VAI SAIR DE GRAÇA</span></div>
+        </div>
+        <div class="bonus-card reveal delay-2">
+          <div class="cover">
+            <img src="assets/bonus-aconselhamento.png" loading="lazy"
+                 alt="Bônus: Guia de Aconselhamento para Jovens — mockup do e-book" />
+          </div>
+          <h3>Guia de Aconselhamento para Jovens</h3>
+          <p>Orientações bíblicas de consulta rápida para o momento de aconselhar um jovem.</p>
+          <div class="bonus-price"><s>R$ 57</s> <span class="free">VAI SAIR DE GRAÇA</span></div>
+        </div>
+      </div>
+
+      <div class="bonus-final reveal">
+        <span class="bonus-final-badge">🎁 Os 3 bônus juntos</span>
+        <p class="bonus-sum">
+          Só em bônus são <s class="was">R$ 141</s> — que hoje entram
+          <strong>totalmente de graça</strong> pra você.
+        </p>
+        <a href="#comprar" class="btn btn-buy btn-lg bonus-cta">
+          Quero os 83 esboços + os 3 bônus grátis <span class="arrow">➔</span>
+        </a>
+        <span class="bonus-final-note">✦ Oferta válida enquanto os bônus estiverem disponíveis</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. DEPOIMENTOS -->
+  <section class="testi">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Quem já está usando</span>
+        <h2>Palavras de líderes que <span class="hl">ministram a jovens</span></h2>
+        <div class="rule"></div>
+        <p>Relatos de quem usou os esboços no culto de jovens, na célula e na Escola Bíblica.</p>
+      </div>
+
+      <div class="grid-testi">
+        <div class="testi-card reveal">
+          <div class="testi-head">
+            <img class="avatar" src="assets/depoimentos/depoimento-1.jpg" loading="lazy" alt="Foto de Pr. Daniel Moreira, leitor dos 83 Esboços Bíblicos para Jovens" />
+            <div class="name">Pr. Daniel Moreira</div>
+            <div class="meta"><span class="verified">✔ Verificado</span> · Londrina/PR</div>
+          </div>
+          <div class="stars">★★★★★</div>
+          <p class="quote">“Eu passava a quinta-feira inteira montando a mensagem. Agora abro o material e em <strong>menos de uma hora</strong> a pregação está de pé — e com mais profundidade.”</p>
+        </div>
+        <div class="testi-card reveal delay-1">
+          <div class="testi-head">
+            <img class="avatar" src="assets/depoimentos/depoimento-2.jpg" loading="lazy" alt="Foto de Tiago Ramalho, líder de jovens" />
+            <div class="name">Tiago Ramalho</div>
+            <div class="meta"><span class="verified">✔ Verificado</span> · Feira de Santana/BA</div>
+          </div>
+          <div class="stars">★★★★★</div>
+          <p class="quote">“Eu tinha medo de tratar ansiedade e acabar culpando o jovem pela fé dele. O material me deu <strong>equilíbrio bíblico</strong> para falar do assunto com responsabilidade.”</p>
+        </div>
+        <div class="testi-card reveal delay-2">
+          <div class="testi-head">
+            <img class="avatar" src="assets/depoimentos/depoimento-3.jpg" loading="lazy" alt="Foto de Sara Nogueira, professora de Escola Bíblica Dominical" />
+            <div class="name">Sara Nogueira</div>
+            <div class="meta"><span class="verified">✔ Verificado</span> · Belo Horizonte/MG</div>
+          </div>
+          <div class="stars">★★★★★</div>
+          <p class="quote">“Dou aula na EBD dos adolescentes. As <strong>perguntas de reflexão</strong> mudaram minha turma: eles finalmente começaram a falar do que sentem.”</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. OFERTA -->
+  <section class="offer" id="comprar">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Sua oferta de hoje</span>
+        <h2>Tenha hoje a sua <span class="hl">biblioteca de esboços</span></h2>
+        <div class="rule"></div>
+      </div>
+
+      <div class="offer-grid">
+        <!-- BÁSICO (decoy) -->
+        <div class="plan basic reveal">
+          <h3>Só os Esboços</h3>
+          <p class="psub">O material completo, sem os bônus.</p>
+          <div class="price">R$ 19,90</div>
+          <ul>
+            <li class="yes"><span class="ic">✓</span> <span class="txt">Os 83 esboços em PDF</span></li>
+            <li class="yes"><span class="ic">✓</span> <span class="txt">Estrutura tema → texto → aplicação</span></li>
+            <li class="no"><span class="ic">✕</span> <span class="txt">52 Quebra-Gelos para Cultos e Células</span></li>
+            <li class="no"><span class="ic">✕</span> <span class="txt">Kit de Slides para Pregações</span></li>
+            <li class="no"><span class="ic">✕</span> <span class="txt">Guia de Aconselhamento para Jovens</span></li>
+          </ul>
+          <button class="btn btn-ghost btn-block" id="abrirDownsell">Quero só o básico</button>
+        </div>
+
+        <!-- VIP (destaque) -->
+        <div class="plan vip reveal delay-1">
+          <span class="ribbon">⭐ O Mais Escolhido</span>
+          <h3>Biblioteca Completa + 3 Bônus</h3>
+          <p class="psub">Tudo o que você precisa para ministrar aos jovens o ano inteiro.</p>
+          <img class="plan-mockup" src="assets/hero-mockup.png" loading="lazy"
+               alt="Mockup do pacote completo: 83 Esboços Bíblicos para Jovens, versão para celular e páginas internas" />
+          <div class="price-row">
+            <span class="anchor">De <s>R$ 141</s> por apenas</span>
+            <span class="price">R$ 29,90</span>
+          </div>
+          <div class="installment">ou 12x de R$ 3,01 · pagamento único</div>
+          <ul>
+            <li class="yes"><span class="ic">✓</span> <span class="txt">Os <strong>83 esboços completos</strong> em PDF</span></li>
+            <li class="yes"><span class="ic">✓</span> <span class="txt">Estrutura tema → texto → 3 pontos → aplicação</span></li>
+            <li class="yes"><span class="ic">✓</span> <span class="txt"><strong>Bônus:</strong> 52 Quebra-Gelos para Cultos e Células</span></li>
+            <li class="yes"><span class="ic">✓</span> <span class="txt"><strong>Bônus:</strong> Kit de Slides para Pregações</span></li>
+            <li class="yes"><span class="ic">✓</span> <span class="txt"><strong>Bônus:</strong> Guia de Aconselhamento para Jovens</span></li>
+            <li class="yes"><span class="ic">✓</span> <span class="txt">Acesso imediato e vitalício</span></li>
+          </ul>
+          <a href="#" class="btn btn-buy btn-lg btn-block" data-checkout="vip">Quero a biblioteca completa <span class="arrow">➔</span></a>
+          <div class="offer-secure">
+            <span>🔒 Compra 100% segura</span> <span>•</span> <span>🛡️ Garantia de 7 dias</span> <span>•</span> <span>⚡ Acesso imediato</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. GARANTIA -->
+  <section class="guarantee">
+    <div class="container">
+      <div class="guarantee-box reveal">
+        <div class="seal-days">
+          <span class="n">7</span>
+          <span class="l">dias</span>
+        </div>
+        <h2>O risco é todo meu</h2>
+        <p>
+          Você pode adquirir hoje, ler com calma e testar os esboços na sua próxima ministração por
+          <strong>7 dias inteiros</strong>. Se achar que não é pra você, é só me avisar e eu
+          <strong>devolvo todo o seu dinheiro</strong> — sem perguntas, sem complicação.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. FAQ -->
+  <section class="faq">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Dúvidas frequentes</span>
+        <h2>Ainda com alguma <span class="hl">pergunta?</span></h2>
+        <div class="rule"></div>
+      </div>
+
+      <div class="faq-list reveal">
+        <details class="faq-item">
+          <summary>Como eu recebo o material? <span class="plus">+</span></summary>
+          <div class="answer">Assim que o pagamento é confirmado, o acesso ao PDF chega no seu e-mail, na hora. É só baixar e usar no celular, no tablet, no computador ou impresso.</div>
+        </details>
+        <details class="faq-item">
+          <summary>É um curso ou um livro de autoajuda? <span class="plus">+</span></summary>
+          <div class="answer">Nenhum dos dois. É uma biblioteca de 83 esboços de pregação em PDF, feita para quem ensina. Ela acelera a sua preparação, mas não substitui o seu estudo pessoal das Escrituras.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Preciso ser pastor ou teólogo? <span class="plus">+</span></summary>
+          <div class="answer">De forma alguma. Cada esboço já vem estruturado do texto bíblico à oração final. Se você lidera, ensina ou discipula jovens, é só abrir e adaptar ao seu contexto.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Posso usar na célula e na Escola Bíblica? <span class="plus">+</span></summary>
+          <div class="answer">Sim. Os esboços funcionam no culto de jovens, na célula, na EBD e no discipulado. O pacote completo ainda traz as perguntas de reflexão prontas para conduzir o grupo.</div>
+        </details>
+        <details class="faq-item">
+          <summary>E se eu não gostar? <span class="plus">+</span></summary>
+          <div class="answer">Você tem 7 dias de garantia total. Se não for pra você, devolvemos 100% do valor, sem burocracia. O risco é todo nosso.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. CTA FINAL -->
+  <section class="final">
+    <div class="container narrow">
+      <span class="eyebrow reveal">Sua próxima mensagem começa aqui</span>
+      <h2 class="reveal delay-1">Que os jovens da sua igreja encontrem <span class="hl">paz na Palavra</span></h2>
+      <p class="urg reveal delay-2">⏳ Oferta de lançamento com os 3 bônus inclusos</p>
+      <div class="reveal delay-3">
+        <a href="#comprar" class="btn btn-gold btn-lg">Quero os meus 83 esboços <span class="arrow">➔</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12. FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="brand">✝ 83 Esboços Bíblicos para Jovens</div>
+      <p class="verse">“Não andeis ansiosos por coisa alguma… e a paz de Deus guardará os vossos corações.” — Filipenses 4:6-7</p>
+      <p class="copy">© 2026 83 Esboços Bíblicos para Jovens que Lutam contra a Ansiedade. Todos os direitos reservados.</p>
+      <p class="disclaimer">
+        Este é um material de apoio ao estudo bíblico e à preparação de mensagens. Não substitui aconselhamento
+        pastoral, psicológico ou acompanhamento médico. A ansiedade não é tratada aqui como falta de fé, e o
+        material não faz promessas de cura. Os relatos apresentados são pessoais e não representam promessa de
+        resultado. Este produto e esta página não têm vínculo com Facebook, Instagram ou Google.
+      </p>
+    </div>
+  </footer>
+
+  <!-- MODAL DOWNSELL -->
+  <div class="downsell-overlay" id="downsellOverlay" role="dialog" aria-modal="true" aria-labelledby="downsellTitle">
+    <div class="downsell-modal">
+      <button class="close" id="fecharDownsell" aria-label="Fechar">×</button>
+      <div class="dtag">Espere! Uma oferta só pra você</div>
+      <img class="downsell-mockup" src="assets/hero-mockup.png" loading="lazy"
+           alt="83 Esboços Bíblicos para Jovens que Lutam contra a Ansiedade — pacote completo" />
+      <h3 id="downsellTitle">Leve o pacote completo por menos</h3>
+      <p>Antes de seguir só com o básico… que tal levar <strong>os 83 esboços + os 3 bônus</strong> por um valor especial?</p>
+      <div class="dprice"><s>R$ 29,90</s> R$ 25,90</div>
+      <a href="#" class="btn btn-buy btn-block" data-checkout="downsell">Sim! Quero o completo com desconto ➔</a>
+      <a href="#" class="refuse" id="recusarDownsell" data-checkout="basico">Não, prefiro só os esboços por R$ 19,90</a>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       JS — 5 IIFEs independentes, com guard clauses
+  ============================================================ -->
+  <script>
+    /* 1. SCROLL-REVEAL */
+    (function(){
+      var els = document.querySelectorAll('.reveal');
+      if(!els.length) return;
+      if(!('IntersectionObserver' in window)){
+        for(var k=0;k<els.length;k++) els[k].classList.add('in');
+        return;
+      }
+      var io = new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+        });
+      }, { threshold:.14, rootMargin:'0px 0px -8% 0px' });
+      els.forEach(function(el){ io.observe(el); });
+    })();
+
+    /* 2. MODAL DOWNSELL */
+    (function(){
+      var open   = document.getElementById('abrirDownsell');
+      var overlay= document.getElementById('downsellOverlay');
+      var close  = document.getElementById('fecharDownsell');
+      if(!open || !overlay) return;
+      function show(e){ if(e) e.preventDefault(); overlay.classList.add('open'); document.body.style.overflow='hidden'; }
+      function hide(){ overlay.classList.remove('open'); document.body.style.overflow=''; }
+      open.addEventListener('click', show);
+      if(close) close.addEventListener('click', hide);
+      overlay.addEventListener('click', function(e){ if(e.target===overlay) hide(); });
+      document.addEventListener('keydown', function(e){ if(e.key==='Escape') hide(); });
+    })();
+
+    /* 3. CHECKOUT LINKS — trocar pelas URLs reais */
+    (function(){
+      var LINKS = {
+        vip:      'https://pay.wiapy.com/CsPDBAh_BWWX',  // Oferta Principal — R$ 29,90
+        downsell: 'https://pay.wiapy.com/BNkQmt1pdAJ5',  // Down Sell — R$ 25,90
+        basico:   'https://pay.wiapy.com/sObI7s2yzPa'    // Plano básico — R$ 19,90
+      };
+      var btns = document.querySelectorAll('[data-checkout]');
+      if(!btns.length) return;
+      btns.forEach(function(b){
+        var key = b.getAttribute('data-checkout');
+        if(LINKS[key]) b.setAttribute('href', LINKS[key]);
+      });
+    })();
+
+    /* 4. TOPBAR MARQUEE — duplica a sequência para loop contínuo */
+    (function(){
+      var track = document.getElementById('topbarTrack');
+      if(!track) return;
+      var seq = track.querySelector('.topbar-seq');
+      if(!seq) return;
+      track.appendChild(seq.cloneNode(true));
+    })();
+
+    /* 6. COMPARATIVO EM DOMINÓ — cada PAR (dor + solução) acende junto,
+          escalonado de cima para baixo quando a seção entra na tela */
+    (function(){
+      var duel = document.querySelector('.compare-duel');
+      if(!duel) return;
+      var items = duel.querySelectorAll('.duel-item');
+      if(!items.length) return;
+
+      function lightUp(){
+        // No desktop os itens vêm aos pares (bad, good) e os 2 da mesma linha
+        // acendem juntos. No mobile os lados são reagrupados em 2 blocos
+        // empilhados, então a ordem visual é: todas as dores, depois todas as
+        // soluções — e o escalonamento tem de seguir essa ordem, não a do par.
+        var stacked = window.matchMedia('(max-width: 768px)').matches;
+        var half = Math.ceil(items.length / 2);
+
+        items.forEach(function(el, i){
+          var step;
+          if(stacked){
+            // i par = dor (posição i/2 no 1º bloco); i ímpar = solução (no 2º)
+            step = (i % 2 === 0) ? (i / 2) : (half + (i - 1) / 2);
+          } else {
+            step = Math.floor(i / 2);
+          }
+          setTimeout(function(){ el.classList.add('lit'); }, step * 110);
+        });
+      }
+
+      if(!('IntersectionObserver' in window)){ lightUp(); return; }
+      var io = new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(e.isIntersecting){ lightUp(); io.unobserve(e.target); }
+        });
+      }, { threshold:.2 });
+      io.observe(duel);
+    })();
+
+    /* 5. SCROLL-DRIVEN — anima o pontilhado/brilho da faixa de diferencial */
+    (function(){
+      var strip = document.querySelector('.desire-strip');
+      if(!strip) return;
+      var ticking = false;
+      function update(){
+        var r = strip.getBoundingClientRect();
+        var vh = window.innerHeight || document.documentElement.clientHeight;
+        var mid = r.top + r.height/2;
+        var start = vh * 0.85, end = vh * 0.5;
+        var p = (start - mid) / (start - end);
+        p = Math.max(0, Math.min(1, p));
+        strip.style.setProperty('--scroll', p.toFixed(4));
+        ticking = false;
+      }
+      function onScroll(){ if(!ticking){ ticking = true; requestAnimationFrame(update); } }
+      window.addEventListener('scroll', onScroll, { passive:true });
+      window.addEventListener('resize', onScroll, { passive:true });
+      update();
+    })();
+  </script>
+</body>
+</html>

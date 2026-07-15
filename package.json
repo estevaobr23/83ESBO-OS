@@ -1,0 +1,15 @@
+{
+  "name": "83-esbocos-jovens-ansiedade",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Página de vendas — 83 Esboços Bíblicos para Jovens que Lutam contra a Ansiedade",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.4.10"
+  }
+}

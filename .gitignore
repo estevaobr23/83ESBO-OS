@@ -1,0 +1,8 @@
+node_modules
+dist
+.DS_Store
+*.local
+.vite
+
+# script de screenshot (uso interno, não faz parte da página)
+_shot.mjs
